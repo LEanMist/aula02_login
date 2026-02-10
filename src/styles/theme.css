@@ -1,0 +1,20 @@
+:root{
+    --cor-da-pagina: #ebde80;
+    --cor-da-box: 
+    #ace789;
+    --cor-texto: #eb7d00;
+
+    --cor-gradiente-inicial: #c4c22d;
+    --cor-gradiente-final: #2dc485;
+
+    --radius-small: 6px;
+    --radius-large: 16px;
+    --spacing: 16px;
+
+    --transition-speed: 0.3s;
+    --transition-ease: ease-in-out;
+
+
+
+
+}
